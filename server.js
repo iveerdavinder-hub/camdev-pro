@@ -435,42 +435,42 @@ const adminLoginLimiter = rateLimit({
 app.get("/admin", (req, res) => {
   res.set("Cache-Control", "no-store");
   res.set("X-Robots-Tag", "noindex, nofollow");
-  res.sendFile(path.join(ROOT, "admin", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "admin", "index.html"));
 });
 
 app.get("/account", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "account", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "account", "index.html"));
 });
 
 app.get("/checkout", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "checkout", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "checkout", "index.html"));
 });
 
 app.get("/deals", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "deals", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "deals", "index.html"));
 });
 
 app.get("/track", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "tracking", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "tracking", "index.html"));
 });
 
 app.get("/search", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "search", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "search", "index.html"));
 });
 
 app.get("/wishlist", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "wishlist", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "wishlist", "index.html"));
 });
 
 app.get("/product/:id", (req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(path.join(ROOT, "product", "index.html"));
+  res.sendFile(path.join(ROOT, "public", "product", "index.html"));
 });
 
 app.use("/api/admin", adminLimiter);
