@@ -1131,15 +1131,23 @@ button { cursor: pointer; }
 }
 .card-cta-row {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
+  flex-wrap: nowrap;
+}
+.card-cta-row .btn-primary {
+  white-space: nowrap;
+  padding: 11px 14px;
+  font-size: 12.5px;
 }
 .card-link {
   background: none;
   border: 0;
   padding: 8px 4px;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   color: hsl(var(--primary));
 }
 .card-link:hover { color: hsl(var(--primary-dark)); }
@@ -2251,12 +2259,13 @@ body.announce-hidden .hero { padding-top: 72px; }
 .cat-tile:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 3px; }
 
 .featured-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
-.featured-controls { display: flex; align-items: center; gap: 10px; }
+.featured-controls { display: none; align-items: center; gap: 10px; }
 .arrow-btn { width: 42px; height: 42px; border-radius: 50%; border: 1px solid hsl(var(--border)); background: #fff; font-size: 18px; color: hsl(var(--foreground)); display: grid; place-items: center; }
 .arrow-btn:hover { border-color: hsl(var(--primary)); color: hsl(var(--primary-dark)); }
-.cards-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 16px; scrollbar-width: thin; }
-.cards-grid .service-card { flex: 0 0 350px; scroll-snap-align: start; }
-@media (max-width: 640px) { .cards-grid .service-card { flex-basis: 82vw; } }
+.cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 4px 0 8px; }
+.cards-grid .service-card { min-width: 0; }
+@media (max-width: 1024px) { .cards-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .cards-grid { grid-template-columns: 1fr; } }
 
 .promo-banner { margin: 0 60px 96px; border-radius: 24px; background: linear-gradient(90deg, hsl(var(--dark-green)), hsl(158 38% 24%)); color: hsl(var(--ivory)); padding: 44px 48px; }
 .promo-inner { max-width: 1160px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
@@ -2273,8 +2282,10 @@ body.announce-hidden .hero { padding-top: 72px; }
 .btn-promo:hover { background: #D97706; color: #fff; }
 
 .new-section { background: hsl(var(--background)); padding: 0 60px 96px; }
-.new-track { max-width: 1160px; margin: 0 auto; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; scrollbar-width: thin; }
-.new-card { flex: 0 0 280px; scroll-snap-align: start; background: #fff; border: 1px solid hsl(var(--border)); border-radius: 18px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+.new-track { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+@media (max-width: 1024px) { .new-track { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .new-track { grid-template-columns: 1fr; } }
+.new-card { min-width: 0; background: #fff; border: 1px solid hsl(var(--border)); border-radius: 18px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
 .new-card img { width: 100%; height: auto; display: block; }
 .new-badge { position: absolute; top: 12px; left: 12px; background: hsl(var(--accent-pink)); color: hsl(340 45% 32%); border-radius: 999px; padding: 4px 12px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .new-body { padding: 18px; display: flex; flex-direction: column; gap: 5px; flex: 1; }
@@ -2347,9 +2358,6 @@ body.announce-hidden .hero { padding-top: 72px; }
         </span>
       </span>
     </span>
-    <a href="#about">About</a>
-    <a href="#faq">FAQs</a>
-    <a href="#contact">Contact</a>
   </nav>
 
   <div class="nav-actions">
@@ -2552,9 +2560,9 @@ body.announce-hidden .hero { padding-top: 72px; }
 <section class="promo-banner reveal" aria-label="Limited time offer">
   <div class="promo-inner">
     <div>
-      <div class="tag-eyebrow">⚡ Flash sale</div>
-      <h2>Up to 70% off top tech — <em>ends tonight</em></h2>
-      <p>Limited quantities, when they're gone, they're gone. VoltEdge flash deals end at midnight.</p>
+      <div class="tag-eyebrow">Wellness offers</div>
+      <h2>Curated wellness packs — <em>save on combos</em></h2>
+      <p>Explore bundle offers for CAMDEV PRO (20 capsules), KIRAN PLUS, and ALFA PLUS (30 capsules). Confirm bundle availability directly via WhatsApp.</p>
     </div>
     <div class="promo-count" role="timer" aria-label="Time left in flash sale">
       <div class="pc-item"><div class="promo-box" id="promoH">00</div><div class="promo-lbl">HRS</div></div>
@@ -2824,8 +2832,9 @@ body.announce-hidden .hero { padding-top: 72px; }
       <h4>Explore</h4>
       <div class="footer-links">
         <a href="#products">Collection</a>
-        <a href="#about">About Camdev Pro</a>
+        <a href="#about">About</a>
         <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
         <a href="/track">Track Your Order</a>
       </div>
     </div>
@@ -2845,7 +2854,7 @@ body.announce-hidden .hero { padding-top: 72px; }
   </div>
   <div class="footer-bottom">
     <span>© <span id="year"></span> Camdev Pro. All rights reserved.</span>
-    <span><a href="#faq" style="color:inherit">FAQs</a> · <a href="#contact" style="color:inherit">Contact</a> · <a href="/account" style="color:inherit">My Account</a> · <a href="/checkout" style="color:inherit">Checkout</a></span>
+    <span><a href="#about" style="color:inherit">About</a> · <a href="#faq" style="color:inherit">FAQs</a> · <a href="#contact" style="color:inherit">Contact</a> · <a href="/account" style="color:inherit">My Account</a> · <a href="/checkout" style="color:inherit">Checkout</a></span>
     <span>Herbal products are not substitutes for medical diagnosis, treatment or prescribed medication.</span>
   </div>
 </footer>
@@ -3540,9 +3549,12 @@ const observer = new IntersectionObserver((entries) => {
     entry.target.classList.add("in-view");
     observer.unobserve(entry.target);
   });
-}, { rootMargin: "-70px 0px", threshold: 0.08 });
+}, { rootMargin: "80px 0px", threshold: 0.01 });
 
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+document.querySelectorAll(".reveal").forEach((el) => {
+  observer.observe(el);
+  if (el.getBoundingClientRect().top < window.innerHeight + 80) el.classList.add("in-view");
+});
 
 function initAboutCarousel() {
   const root = document.getElementById("aboutCarousel");
@@ -3709,14 +3721,19 @@ init();
     if (e.target.closest(".mini-view-bag") && typeof openBag === "function") openBag();
   });
 
-  // View all: reset search + filter
+  // View all: reset active filter/search, or jump to full catalogue search
   document.getElementById("viewAllBtn")?.addEventListener("click", () => {
-    if (mainSearch) mainSearch.value = "";
-    if (navSearch) navSearch.value = "";
-    activeFilter = "all";
-    if (typeof renderFilters === "function") renderFilters();
-    if (typeof renderProducts === "function") renderProducts();
-    document.getElementById("products")?.scrollIntoView({ behavior: "smooth" });
+    const hadFilter = (mainSearch && mainSearch.value.trim()) || (navSearch && navSearch.value.trim()) || activeFilter !== "all";
+    if (hadFilter) {
+      if (mainSearch) mainSearch.value = "";
+      if (navSearch) navSearch.value = "";
+      activeFilter = "all";
+      if (typeof renderFilters === "function") renderFilters();
+      if (typeof renderProducts === "function") renderProducts();
+      document.getElementById("products")?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      location.href = "/search";
+    }
   });
 
   // Featured carousel arrows

@@ -715,7 +715,7 @@ $("#bigSearchInput").addEventListener("input", (e) => {
   query = e.target.value;
   updateClearBtn();
   clearTimeout(debounceTimer);
-  debounceTimer = setTimeout(() => runSearch(false), 250);
+  debounceTimer = setTimeout(() => runSearch(false), 80);
 });
 $("#bigSearchInput").addEventListener("keydown", (e) => {
   if (e.key === "Enter") { e.preventDefault(); submitSearch(e.target.value); }

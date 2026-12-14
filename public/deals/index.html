@@ -3,876 +3,560 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1F2937">
-<meta name="description" content="VoltEdge Flash Sale — up to 70% off top tech. Limited quantities, ends tonight at midnight.">
-<title>Flash Sale & Daily Deals | VoltEdge</title>
+<meta name="theme-color" content="#14342a">
+<meta name="description" content="Camdev Pro Wellness Offers — explore CAMDEV PRO, KIRAN PLUS, and ALFA PLUS curated bundles and WhatsApp-exclusive combo enquiry offers.">
+<title>Wellness Offers &amp; Bundles | Camdev Pro</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
+  --primary: #2d9a4e;
+  --primary-dark: #1e7a3c;
+  --primary-light: #edf7ed;
+  --dark: #14342a;
+  --ink: #0c170c;
+  --muted: #5b6d5f;
+  --border: #dce8dc;
+  --bg: #f6faf5;
   --amber: #F59E0B;
-  --amber-dark: #D97706;
-  --red: #DC2626;
-  --ink: #1F2937;
-  --ink-dark: #111827;
-  --gray: #6B7280;
-  --border: #E5E7EB;
-  --bg: #F9FAFB;
-  --green: #22C55E;
-  --yellow: #EAB308;
-  --red-bar: #EF4444;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
-a { color: inherit; }
+a { color: inherit; text-decoration: none; }
 button, input { font: inherit; }
 button { cursor: pointer; }
-:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-.hidden { display: none !important; }
-.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 
-/* Announcement */
-.announce { background: var(--amber); color: var(--ink); overflow: hidden; }
-.announce-inner { max-width: 1240px; margin: 0 auto; padding: 9px 24px; text-align: center; font-weight: 700; font-size: 14px; }
-.announce-track { display: inline-block; white-space: nowrap; }
+.announce {
+  background: var(--dark);
+  color: #f7f1e5;
+  text-align: center;
+  padding: 9px 16px;
+  font-size: 13px;
+}
+.announce a { color: #f5b942; text-decoration: underline; font-weight: 600; }
 
-/* Nav */
 .navbar {
-  position: sticky; top: 0; z-index: 60; height: 72px;
-  background: #fff; border-bottom: 1px solid var(--border);
-  display: flex; align-items: center; gap: 28px; padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 24px;
 }
-.logo { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 900; font-size: 22px; letter-spacing: -.01em; flex-shrink: 0; }
-.logo svg { color: var(--amber); }
-.nav-links { display: flex; gap: 26px; margin: 0 auto; }
-.nav-links a { text-decoration: none; font-weight: 600; font-size: 14.5px; color: var(--gray); padding: 6px 2px; }
-.nav-links a:hover { color: var(--ink); }
-.nav-links a.active { color: var(--ink); box-shadow: inset 0 -3px 0 var(--amber); }
-.nav-right { display: flex; align-items: center; gap: 14px; margin-left: auto; }
-.search-box { position: relative; width: 280px; }
-.search-box input {
-  width: 100%; padding: 10px 14px 10px 38px; border: 1px solid var(--border); border-radius: 999px;
-  background: var(--bg); font-size: 14px; outline: none;
+.nav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
-.search-box input:focus { border-color: var(--amber); background: #fff; }
-.search-box svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(--gray); }
-.icon-btn { position: relative; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border); background: #fff; display: grid; place-items: center; color: var(--ink); text-decoration: none; flex-shrink: 0; }
-.icon-btn:hover { border-color: var(--amber); }
-.cart-count {
-  position: absolute; top: -5px; right: -5px; min-width: 20px; height: 20px; padding: 0 5px;
-  border-radius: 999px; background: var(--red); color: #fff; font-size: 11px; font-weight: 800;
-  display: grid; place-items: center;
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 16px;
 }
-.cart-count.zero { display: none; }
+.logo img { height: 34px; width: auto; display: block; }
+.nav-links {
+  display: flex;
+  gap: 24px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.nav-links a:hover, .nav-links a.active { color: var(--ink); font-weight: 600; }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--primary);
+  color: #fff;
+  transition: background 0.18s ease;
+}
+.btn:hover { background: var(--primary-dark); }
+.btn-outline {
+  background: #fff;
+  color: var(--ink);
+  border: 1.5px solid var(--border);
+}
+.btn-outline:hover { border-color: var(--ink); background: #fff; }
+.bag-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
 
-/* Hero */
 .hero {
-  position: relative; overflow: hidden; min-height: 50vh;
-  background:
-    radial-gradient(circle at 15% 20%, rgba(245,158,11,.16), transparent 42%),
-    radial-gradient(circle at 85% 80%, rgba(245,158,11,.1), transparent 40%),
-    linear-gradient(135deg, #1F2937, #111827);
-  color: #fff; display: flex; align-items: center; justify-content: center; text-align: center;
+  background: linear-gradient(120deg, #0c1f0e 0%, #14342a 60%, #1e4d3c 100%);
+  color: #fff;
   padding: 64px 24px;
 }
-.hero-pattern {
-  position: absolute; inset: 0; opacity: .5; pointer-events: none;
-  background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);
-  background-size: 26px 26px;
+.hero-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 36px;
+  align-items: center;
 }
-.hero-inner { position: relative; z-index: 2; }
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #f5b942;
+  margin-bottom: 12px;
+}
 .hero h1 {
-  margin: 0; font-size: 72px; font-weight: 900; letter-spacing: -.02em; line-height: 1;
-  color: var(--amber); text-shadow: 0 0 34px rgba(245,158,11,.45);
+  margin: 0 0 14px;
+  font-size: clamp(32px, 4.2vw, 52px);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
 }
-.hero .sub { margin: 18px auto 0; max-width: 620px; font-size: 18px; color: rgba(255,255,255,.85); }
-.countdown { display: flex; justify-content: center; gap: 14px; margin: 34px 0 8px; }
-.count-item { text-align: center; }
-.count-box {
-  width: 80px; height: 80px; border-radius: 14px; background: var(--amber); color: var(--ink);
-  display: grid; place-items: center; box-shadow: 0 10px 24px rgba(245,158,11,.25);
+.hero p {
+  margin: 0 0 26px;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 520px;
 }
-.count-box span { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; display: inline-block; }
-.count-box span.flip { animation: flipNum .28s ease-in-out; }
-@keyframes flipNum { 0% { transform: scaleY(1); opacity: 1; } 50% { transform: scaleY(.35); opacity: .65; } 100% { transform: scaleY(1); opacity: 1; } }
-.count-lbl { margin-top: 9px; font-size: 12px; font-weight: 800; letter-spacing: .22em; color: rgba(255,255,255,.7); }
-.count-colon { font-family: ui-monospace, monospace; font-size: 34px; font-weight: 800; color: var(--amber); padding-top: 20px; }
-.btn-amber {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  background: var(--amber); color: var(--ink); border: 0; border-radius: 10px;
-  height: 48px; padding: 0 30px; font-weight: 800; font-size: 15px; text-decoration: none;
-  transition: background .18s ease, transform .18s ease;
+.countdown {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 14px 18px;
 }
-.btn-amber:hover { background: var(--amber-dark); color: #fff; }
-.btn-amber:active { transform: scale(.98); }
-.hero .btn-amber { margin-top: 26px; }
-.float-tile {
-  position: absolute; z-index: 1; width: 132px; height: 132px; border-radius: 22px;
-  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
-  display: grid; place-items: center; font-size: 64px;
+.cd-box {
+  background: var(--amber);
+  color: #1f2937;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  min-width: 48px;
+  text-align: center;
 }
-.float-tile.left-top { left: 6%; top: 16%; transform: rotate(-6deg); }
-.float-tile.right-top { right: 6%; top: 12%; transform: rotate(5deg); }
-.float-tile.right-bottom { right: 10%; bottom: 10%; transform: rotate(-4deg); }
-.float-tile.left-bottom { left: 9%; bottom: 12%; transform: rotate(6deg); }
+.cd-lbl { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.75; margin-top: 4px; text-align: center; }
 
-/* Category bar */
-.cat-bar {
-  position: sticky; top: 72px; z-index: 50; background: #fff;
-  border-bottom: 1px solid var(--border);
+.section { padding: 56px 0; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
 }
-.cat-inner { display: flex; gap: 6px; overflow-x: auto; padding: 12px 24px; max-width: 1240px; margin: 0 auto; scrollbar-width: none; }
-.cat-inner::-webkit-scrollbar { display: none; }
+.section-head h2 { margin: 0; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.03em; }
+.section-head p { margin: 6px 0 0; color: var(--muted); font-size: 14px; font-weight: 300; }
+
+.cat-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
 .cat-tab {
-  white-space: nowrap; background: none; border: 0; padding: 9px 6px; font-weight: 600; font-size: 14.5px;
-  color: var(--gray); border-bottom: 3px solid transparent; text-decoration: none;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 12.5px;
+  font-weight: 500;
 }
-.cat-tab:hover { color: var(--ink); }
-.cat-tab.active { color: var(--ink); border-bottom-color: var(--amber); }
-.cat-tab .cnt { color: var(--gray); font-weight: 500; }
+.cat-tab.active, .cat-tab:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
 
-/* Sections */
-section.block { padding: 48px 0; }
-.sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
-.sec-head h2 { margin: 0; font-size: 30px; font-weight: 900; letter-spacing: -.02em; }
-.sec-head p { margin: 4px 0 0; color: var(--gray); }
-
-/* Featured deal */
-.featured-card {
-  background: #fff; border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
-  display: grid; grid-template-columns: 50% 50%;
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
-.featured-media {
-  position: relative; background: linear-gradient(150deg, #F3F4F6, #E5E7EB);
-  display: grid; place-items: center; min-height: 360px; font-size: 172px;
-}
-.save-badge {
-  position: absolute; top: 18px; left: 18px; background: var(--red); color: #fff;
-  font-weight: 900; font-size: 15px; border-radius: 999px; padding: 8px 16px;
-  box-shadow: 0 8px 20px rgba(220,38,38,.35);
-}
-.featured-body { padding: 34px; display: flex; flex-direction: column; }
-.deal-label { color: var(--amber-dark); font-weight: 900; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
-.featured-body h2 { margin: 0 0 10px; font-size: 27px; font-weight: 800; letter-spacing: -.01em; line-height: 1.25; }
-.stars { color: var(--amber); letter-spacing: 1px; font-size: 15px; }
-.stars .rev { color: var(--gray); letter-spacing: 0; font-weight: 500; font-size: 13.5px; }
-.price-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
-.price-was { color: var(--gray); text-decoration: line-through; font-size: 19px; font-weight: 600; }
-.price-now { color: var(--amber); font-weight: 900; font-size: 34px; }
-.save-note { color: var(--red); font-weight: 700; font-size: 14.5px; margin-top: 4px; }
-.feat-list { margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
-.feat-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
-.feat-list svg { color: var(--amber-dark); flex-shrink: 0; margin-top: 2px; }
-.mini-count { margin-top: 20px; font-weight: 700; font-size: 15px; }
-.mini-count .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; color: var(--red); }
-.stock-line { margin-top: 12px; }
-.stock-bar { height: 9px; border-radius: 999px; background: #E5E7EB; overflow: hidden; }
-.stock-fill { height: 100%; border-radius: 999px; transition: width .5s ease; }
-.stock-fill.green { background: var(--green); }
-.stock-fill.yellow { background: var(--yellow); }
-.stock-fill.red { background: var(--red-bar); }
-.stock-label { margin-top: 8px; font-size: 13.5px; font-weight: 700; }
-.stock-label.red { color: var(--red); }
-.stock-label.normal { color: var(--ink); }
-.featured-body .btn-amber { width: 100%; margin-top: 22px; }
-.trust-note { margin-top: 14px; display: flex; align-items: center; gap: 8px; justify-content: center; color: var(--gray); font-size: 13.5px; font-weight: 600; }
-.trust-note svg { color: var(--amber-dark); }
-
-/* Deals grid */
-.deals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .deal-card {
-  background: #fff; border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
-  display: flex; flex-direction: column; transition: box-shadow .2s ease, transform .2s ease;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-.deal-card:hover { box-shadow: 0 14px 34px rgba(17,24,39,.12); transform: translateY(-3px); }
-.deal-media { position: relative; aspect-ratio: 1/1; background: #fff; display: grid; place-items: center; font-size: 96px; border-bottom: 1px solid var(--border); }
-.disc-badge {
-  position: absolute; top: 12px; left: 12px; width: 52px; height: 52px; border-radius: 50%;
-  background: var(--red); color: #fff; display: grid; place-items: center;
-  font-weight: 900; font-size: 14px; transform: rotate(-8deg);
+.deal-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 32px rgba(45, 154, 78, 0.1);
 }
-.wish-btn {
-  position: absolute; top: 10px; right: 10px; width: 38px; height: 38px; border-radius: 50%;
-  border: 1px solid var(--border); background: #fff; display: grid; place-items: center; color: var(--gray);
-  transition: color .15s ease, border-color .15s ease;
+.deal-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--bg);
+  overflow: hidden;
 }
-.wish-btn svg { width: 19px; height: 19px; }
-.wish-btn:hover { color: var(--red); border-color: var(--red); }
-.wish-btn.on { color: var(--red); border-color: var(--red); }
-.wish-btn.on svg path { fill: var(--red); }
-.deal-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
-.deal-cat { font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gray); }
-.deal-name {
-  margin: 6px 0 8px; font-size: 16px; font-weight: 600; line-height: 1.4;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 44px;
+.deal-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.deal-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
 }
-.deal-price { display: flex; align-items: baseline; gap: 10px; margin-top: 8px; }
-.deal-price .now { color: var(--amber); font-weight: 900; font-size: 21px; }
-.deal-price .was { color: var(--gray); text-decoration: line-through; font-weight: 600; }
-.deal-ends { margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--red); font-family: ui-monospace, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
-.deal-body .stock-line { margin-top: 10px; }
-.deal-body .btn-amber { margin-top: auto; height: 44px; width: 100%; font-size: 14px; }
-.deal-body .spacer-sm { height: 14px; }
+.deal-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.deal-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.deal-body h3 { margin: 0 0 8px; font-size: 20px; }
+.deal-body p {
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.deal-meta {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.deal-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11.5px;
+}
+.deal-price { color: var(--primary); font-weight: 600; }
+.deal-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.deal-actions .btn { flex: 1; white-space: nowrap; }
 
-.urgency-banner {
-  grid-column: 1 / -1; border-radius: 12px; padding: 22px 28px; color: #fff;
-  background: linear-gradient(90deg, var(--red), var(--amber));
-  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+.bundle-banner {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
 }
-.fire { font-size: 34px; display: inline-block; animation: firePulse 1s ease-in-out infinite; }
-@keyframes firePulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.22) rotate(-4deg); } }
-.urgency-banner .u-big { font-weight: 900; font-size: 20px; }
-.urgency-banner .u-small { font-weight: 600; opacity: .92; font-size: 14.5px; }
+.bundle-banner h3 { margin: 0 0 6px; font-size: 22px; }
+.bundle-banner p { margin: 0; color: var(--muted); font-size: 14px; max-width: 560px; }
 
-/* Lightning carousel */
-.lightning-track {
-  display: flex; gap: 16px; overflow-x: auto; padding: 6px 2px 18px;
-  scroll-snap-type: x proximity; cursor: grab; scrollbar-width: thin;
+footer {
+  background: var(--ink);
+  color: #fff;
+  padding: 40px 24px 24px;
+  margin-top: 24px;
 }
-.lightning-track.dragging { cursor: grabbing; scroll-snap-type: none; }
-.lightning-card {
-  flex: 0 0 220px; scroll-snap-align: start; background: #fff; border: 1px solid var(--border);
-  border-radius: 8px; overflow: hidden; position: relative; display: flex; flex-direction: column;
+.foot-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
 }
-.lightning-card .lm-media { aspect-ratio: 1/1; display: grid; place-items: center; font-size: 74px; background: #fff; border-bottom: 1px solid var(--border); position: relative; }
-.extra-badge {
-  position: absolute; left: 0; right: 0; bottom: 0; background: var(--red); color: #fff;
-  font-weight: 900; font-size: 12px; letter-spacing: .06em; text-align: center; padding: 6px 4px;
-}
-.lightning-body { padding: 14px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-.lightning-body .nm { font-weight: 600; font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 40px; }
-.lightning-body .ends { color: var(--red); font-weight: 800; font-family: ui-monospace, monospace; font-size: 13px; font-variant-numeric: tabular-nums; }
-.lightning-body .btn-amber { margin-top: auto; height: 40px; font-size: 13px; padding: 0 16px; }
+.foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.foot-links a:hover { color: #fff; text-decoration: underline; }
 
-/* Recently viewed */
-.recent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.recent-note { margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--amber-dark); }
-
-/* Email alerts */
-.alerts-banner { background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 16px; padding: 36px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
-.alerts-banner h2 { font-size: 26px; font-weight: 900; margin: 0 0 6px; }
-.alerts-banner p { margin: 0; color: #92400E; font-weight: 500; }
-.alert-form { display: flex; gap: 10px; flex-wrap: wrap; }
-.alert-form input { width: 280px; max-width: 100%; padding: 13px 18px; border: 1.5px solid #F59E0B; border-radius: 10px; font-size: 15px; outline: none; background: #fff; }
-.alert-form input:focus { border-color: var(--amber-dark); }
-.alert-ok { font-weight: 800; color: #065F46; font-size: 16px; }
-
-/* Trust bar + footer */
-.trust-bar { background: #fff; border-top: 1px solid var(--border); }
-.trust-bar-inner { max-width: 1240px; margin: 0 auto; padding: 26px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; text-align: center; font-weight: 700; font-size: 15px; }
-.trust-bar .t-icon { font-size: 24px; display: block; margin-bottom: 7px; }
-footer { background: var(--ink-dark); color: #D1D5DB; padding: 56px 0 30px; }
-.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 36px; }
-.footer-grid h4 { color: #fff; margin: 0 0 14px; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; }
-.footer-grid a { display: block; color: #D1D5DB; text-decoration: none; margin-bottom: 10px; font-size: 14.5px; }
-.footer-grid a:hover { color: var(--amber); }
-.footer-bottom { border-top: 1px solid #374151; padding-top: 22px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-size: 13.5px; }
-
-/* Sticky cart bar + drawer */
-.sticky-bar {
-  position: fixed; left: 50%; transform: translate(-50%, 120px); bottom: 16px; z-index: 70;
-  background: var(--ink); color: #fff; border-radius: 999px; padding: 8px 8px 8px 22px;
-  display: flex; align-items: center; gap: 18px; box-shadow: 0 16px 40px rgba(17,24,39,.35);
-  transition: transform .3s ease; max-width: calc(100vw - 24px);
-}
-.sticky-bar.show { transform: translate(-50%, 0); }
-.sticky-bar .sb-total { font-weight: 800; white-space: nowrap; }
-.sticky-bar .btn-amber { height: 42px; }
-.overlay { position: fixed; inset: 0; background: rgba(17,24,39,.55); opacity: 0; pointer-events: none; transition: opacity .25s ease; z-index: 80; }
-.overlay.show { opacity: 1; pointer-events: auto; }
-.drawer {
-  position: fixed; top: 0; right: 0; height: 100dvh; width: min(400px, 92vw); background: #fff; z-index: 90;
-  transform: translateX(105%); transition: transform .3s ease; display: flex; flex-direction: column;
-  box-shadow: -18px 0 44px rgba(17,24,39,.25);
-}
-.drawer.open { transform: translateX(0); }
-.drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 20px 22px; border-bottom: 1px solid var(--border); }
-.drawer-head h2 { margin: 0; font-size: 20px; font-weight: 900; }
-.close-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: #fff; font-size: 18px; line-height: 1; }
-.drawer-items { flex: 1; overflow-y: auto; padding: 10px 22px; }
-.cart-row { display: flex; gap: 14px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border); }
-.cart-row .thumb { width: 60px; height: 60px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); display: grid; place-items: center; font-size: 28px; flex-shrink: 0; }
-.cart-row h4 { margin: 0; font-size: 14.5px; }
-.cart-row small { color: var(--gray); }
-.qty { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; }
-.qty button { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--border); background: #fff; font-weight: 800; }
-.drawer-foot { padding: 20px 22px; border-top: 1px solid var(--border); }
-.drawer-foot .total { display: flex; justify-content: space-between; font-weight: 900; font-size: 17px; margin-bottom: 14px; }
-.cart-empty { text-align: center; color: var(--gray); padding: 44px 10px; font-weight: 500; }
 .toast {
-  position: fixed; left: 50%; bottom: 92px; transform: translate(-50%, 20px);
-  background: var(--ink); color: #fff; border-radius: 999px; padding: 12px 22px;
-  font-size: 14px; font-weight: 600; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 100; max-width: 92vw; text-align: center;
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translate(-50%, 80px);
+  background: var(--ink);
+  color: #fff;
+  border-radius: 999px;
+  padding: 11px 20px;
+  font-size: 13px;
+  z-index: 90;
+  opacity: 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast.show { transform: translate(-50%, 0); opacity: 1; }
 
-@media (max-width: 1024px) {
-  .float-tile { display: none; }
-  .featured-card { grid-template-columns: 1fr; }
-  .featured-media { min-height: 280px; font-size: 130px; }
-  .deals-grid { grid-template-columns: repeat(2, 1fr); }
-  .recent-grid { grid-template-columns: repeat(2, 1fr); }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
+@media (max-width: 900px) {
+  .hero-inner, .deals-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
-}
-@media (max-width: 768px) {
-  .announce-inner { text-align: left; }
-  .announce-track { display: inline-block; animation: marquee 14s linear infinite; }
-  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  .hero { min-height: auto; padding: 48px 20px 56px; }
-  .hero h1 { font-size: 40px; }
-  .hero .sub { font-size: 16px; }
-  .count-box { width: 56px; height: 56px; border-radius: 10px; }
-  .count-box span { font-size: 24px; }
-  .count-colon { font-size: 24px; padding-top: 12px; }
-  .search-box { display: none; }
-  .cat-bar { top: 72px; }
-  .deals-grid { grid-template-columns: 1fr; }
-  .deal-card { flex-direction: row; }
-  .deal-media { flex: 0 0 132px; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--border); font-size: 56px; }
-  .disc-badge { width: 44px; height: 44px; font-size: 12px; top: 8px; left: 8px; }
-  .recent-grid { grid-template-columns: repeat(2, 1fr); }
-  .alerts-banner { grid-template-columns: 1fr; padding: 28px 22px; }
-  .trust-bar-inner { grid-template-columns: repeat(2, 1fr); }
-  .footer-grid { grid-template-columns: 1fr; }
-  section.block { padding: 36px 0; }
-}
-@media (max-width: 480px) {
-  .recent-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .trust-bar-inner { grid-template-columns: 1fr 1fr; font-size: 13.5px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
-  .announce-track { animation: none !important; }
 }
 </style>
 </head>
 <body>
 
 <div class="announce">
-  <div class="announce-inner"><span class="announce-track">⚡ FLASH SALE: Up to 70% off — Ends tonight at midnight! &nbsp;&nbsp;·&nbsp;&nbsp; ⚡ FLASH SALE: Up to 70% off — Ends tonight at midnight! &nbsp;&nbsp;·&nbsp;&nbsp;</span></div>
+  Free standard shipping on every order · <a href="/">Return to Camdev Pro Home</a>
 </div>
 
 <header class="navbar">
-  <a class="logo" href="/deals" aria-label="VoltEdge home">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-    VoltEdge
-  </a>
-  <nav class="nav-links" aria-label="Primary">
-    <a href="#deals">Shop</a>
-    <a href="#categories">Categories</a>
-    <a href="/deals" class="active" aria-current="page">Deals</a>
-    <a href="#featured">New Arrivals</a>
-    <a href="#alerts">Support</a>
-  </nav>
-  <div class="nav-right">
-    <label class="search-box">
-      <span class="sr-only" style="position:absolute;left:-9999px">Search deals</span>
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-      <input id="searchInput" type="search" placeholder="Search deals…" aria-label="Search deals">
-    </label>
-    <a class="icon-btn" href="/account" aria-label="Your account">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+  <div class="nav-inner">
+    <a class="logo" href="/">
+      <img src="/images/logo-mark.png" alt="Camdev Pro logo">
+      <span>Camdev Pro</span>
     </a>
-    <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open cart">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-      <span class="cart-count zero" id="cartCount">0</span>
-    </button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/deals" class="active" aria-current="page">Wellness Offers</a>
+      <a href="/search">Search</a>
+      <a href="/wishlist">Wishlist</a>
+      <a href="/track">Track Order</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="/checkout">Bag <span class="bag-pill" id="bagCount">0</span></a>
+      <a class="btn" href="https://wa.me/919779718814?text=Hello%20Camdev%20Pro%2C%20I%20would%20like%20to%20know%20about%20current%20combo%20offers." target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-pattern" aria-hidden="true"></div>
-  <div class="float-tile left-top" aria-hidden="true">🎧</div>
-  <div class="float-tile left-bottom" aria-hidden="true">📷</div>
-  <div class="float-tile right-top" aria-hidden="true">💻</div>
-  <div class="float-tile right-bottom" aria-hidden="true">🎮</div>
   <div class="hero-inner">
-    <h1>FLASH SALE</h1>
-    <p class="sub">Up to 70% off top tech. Limited quantities. When they're gone, they're gone.</p>
-    <div class="countdown" id="masterCountdown" role="timer" aria-label="Time left in flash sale">
-      <div class="count-item"><div class="count-box"><span id="cdH">08</span></div><div class="count-lbl">HRS</div></div>
-      <div class="count-colon" aria-hidden="true">:</div>
-      <div class="count-item"><div class="count-box"><span id="cdM">42</span></div><div class="count-lbl">MIN</div></div>
-      <div class="count-colon" aria-hidden="true">:</div>
-      <div class="count-item"><div class="count-box"><span id="cdS">17</span></div><div class="count-lbl">SEC</div></div>
+    <div>
+      <div class="eyebrow">Camdev Pro · Herbal Wellness Offers</div>
+      <h1>Curated wellness packs &amp; combo offers.</h1>
+      <p>Explore bundle enquiries across CAMDEV PRO (20 capsules), KIRAN PLUS, and ALFA PLUS (30 capsules). Add products to your bag or message +91 97797 18814 on WhatsApp to confirm pricing and delivery.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="#offers">View Offers</a>
+        <a class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)" href="/search">Browse Catalogue</a>
+      </div>
     </div>
-    <a class="btn-amber" href="#deals">Shop All Deals</a>
+    <div>
+      <div style="font-size:12px;text-transform:uppercase;letter-spacing:.12em;opacity:.75;margin-bottom:10px">Daily Offer Window</div>
+      <div class="countdown" role="timer" aria-label="Time left in today's offer window">
+        <div><div class="cd-box" id="cdH">00</div><div class="cd-lbl">HRS</div></div>
+        <span style="font-weight:700;font-size:20px">:</span>
+        <div><div class="cd-box" id="cdM">00</div><div class="cd-lbl">MIN</div></div>
+        <span style="font-weight:700;font-size:20px">:</span>
+        <div><div class="cd-box" id="cdS">00</div><div class="cd-lbl">SEC</div></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<div class="cat-bar" id="categories">
-  <div class="cat-inner" id="catTabs" role="tablist" aria-label="Deal categories"></div>
-</div>
-
-<main>
-  <div class="wrap" style="padding-top:40px">
-    <!-- Featured deal -->
-    <section id="featured" aria-labelledby="featuredTitle">
-      <div class="featured-card">
-        <div class="featured-media" role="img" aria-label="Sony WH-1000XM5 Wireless Headphones">
-          <span aria-hidden="true">🎧</span>
-          <span class="save-badge">SAVE 45%</span>
-        </div>
-        <div class="featured-body">
-          <div class="deal-label">⚡ Deal of the Day</div>
-          <h2 id="featuredTitle">Sony WH-1000XM5 Wireless Headphones</h2>
-          <div class="stars" aria-label="Rated 4.8 out of 5">★★★★★ <span class="rev">4.8 · 2,341 reviews</span></div>
-          <div class="price-row">
-            <span class="price-was">$349.99</span>
-            <span class="price-now">$189.99</span>
-          </div>
-          <div class="save-note">You save $160.00 (45%)</div>
-          <ul class="feat-list">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Industry-leading noise cancellation</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>30-hour battery life</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Multipoint Bluetooth connection</li>
-          </ul>
-          <div class="mini-count">This deal ends in <span class="mono" id="featuredCountdown">04:22:08</span></div>
-          <div class="stock-line">
-            <div class="stock-bar"><div class="stock-fill red" style="width:78%"></div></div>
-            <div class="stock-label red">Only 12 left at this price</div>
-          </div>
-          <button type="button" class="btn-amber" data-add-cart="sony-xm5">Add to Cart</button>
-          <div class="trust-note">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            🔒 Price match guarantee
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Deals grid -->
-    <section class="block" id="deals" aria-labelledby="dealsTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="dealsTitle">Today's Deals</h2>
-          <p id="dealsSub">Limited quantities — prices go back up when the timer hits zero.</p>
-        </div>
-      </div>
-      <div class="deals-grid" id="dealsGrid"></div>
-      <p id="noDeals" class="hidden" style="text-align:center;color:var(--gray);font-weight:600;padding:30px 0">No deals match your search. Try another category or term.</p>
-    </section>
-
-    <!-- Lightning deals -->
-    <section class="block" style="padding-top:8px" aria-labelledby="lightningTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="lightningTitle">⚡ Lightning Deals — Extra 10% off for the next 2 hours</h2>
-          <p>Drag or swipe to browse. Extra 10% is already applied to these prices.</p>
-        </div>
-      </div>
-      <div class="lightning-track" id="lightningTrack"></div>
-    </section>
-
-    <!-- Recently viewed -->
-    <section class="block" style="padding-top:8px" aria-labelledby="recentTitle">
-      <div class="sec-head">
-        <div>
-          <h2 id="recentTitle">Based on your browsing</h2>
-          <p>Personalized deals from products you recently checked out.</p>
-        </div>
-      </div>
-      <div class="recent-grid" id="recentGrid"></div>
-    </section>
-
-    <!-- Email alerts -->
-    <section class="block" id="alerts" style="padding-top:8px" aria-labelledby="alertsTitle">
-      <div class="alerts-banner">
-        <div>
-          <h2 id="alertsTitle">Never miss a deal 🔔</h2>
-          <p>Get flash sale alerts before they go live. Join 28,000+ deal hunters.</p>
-        </div>
-        <form class="alert-form" id="alertForm">
-          <label class="sr-only" for="alertEmail" style="position:absolute;left:-9999px">Email address</label>
-          <input id="alertEmail" type="email" placeholder="you@example.com" autocomplete="email">
-          <button class="btn-amber" type="submit">Notify Me</button>
-          <span class="alert-ok hidden" id="alertOk">You're on the list — watch your inbox before the next flash sale.</span>
-        </form>
-      </div>
-    </section>
-  </div>
-</main>
-
-<div class="trust-bar">
-  <div class="trust-bar-inner">
-    <div><span class="t-icon" aria-hidden="true">🚚</span>Free shipping on orders $50+</div>
-    <div><span class="t-icon" aria-hidden="true">↩️</span>30-day easy returns</div>
-    <div><span class="t-icon" aria-hidden="true">🔒</span>Secure checkout</div>
-    <div><span class="t-icon" aria-hidden="true">💰</span>Price match guarantee</div>
-  </div>
-</div>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
+<main class="wrap">
+  <section class="section" id="offers">
+    <div class="section-head">
       <div>
-        <a class="logo" href="/deals" style="color:#fff;margin-bottom:14px">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-          VoltEdge
-        </a>
-        <p style="margin:0;font-size:14.5px;max-width:300px">High-voltage tech at rock-bottom prices. New flash deals drop every day — when they're gone, they're gone.</p>
-      </div>
-      <div>
-        <h4>Shop</h4>
-        <a href="#deals">All Deals</a>
-        <a href="#featured">Deal of the Day</a>
-        <a href="#categories">Categories</a>
-        <a href="#alerts">Deal Alerts</a>
-      </div>
-      <div>
-        <h4>Support</h4>
-        <a href="#alerts">Contact Us</a>
-        <a href="#alerts">Shipping &amp; Returns</a>
-        <a href="#alerts">Price Match Guarantee</a>
-        <a href="/account">Your Account</a>
-      </div>
-      <div>
-        <h4>Visit / Hours</h4>
-        <a href="/deals">Online only — ships nationwide</a>
-        <a href="#alerts">Support: Mon–Fri, 9am–6pm</a>
-        <a href="/account">Track your order</a>
+        <h2>Featured Formulations &amp; Offers</h2>
+        <p>Select individual packs or add multiple formulas to your bag for a WhatsApp combo quote.</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> VoltEdge. All rights reserved.</span>
-      <span>Prices and availability change quickly during flash sales.</span>
+
+    <div class="cat-tabs" id="catTabs"></div>
+    <div class="deals-grid" id="dealsGrid"></div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="bundle-banner">
+      <div>
+        <h3>Complete 3-Formula Wellness Routine</h3>
+        <p>Combine CAMDEV PRO (20 capsules), KIRAN PLUS, and ALFA PLUS (30 capsules) in one bag and confirm bundle pricing directly with our team on WhatsApp.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button type="button" class="btn" id="addAllComboBtn">Add All 3 to Bag</button>
+        <a class="btn btn-outline" href="/checkout">Go to Checkout →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <span>© <span id="year"></span> Camdev Pro. All rights reserved.</span>
+    <div class="foot-links">
+      <a href="/">Home</a>
+      <a href="/search">Catalogue</a>
+      <a href="/wishlist">Wishlist</a>
+      <a href="/account">Account</a>
+      <a href="/track">Track Order</a>
+      <a href="https://wa.me/919779718814" target="_blank" rel="noopener">WhatsApp +91 97797 18814</a>
     </div>
   </div>
 </footer>
 
-<div class="sticky-bar" id="stickyBar">
-  <span class="sb-total" id="stickyTotal">Cart · $0.00</span>
-  <button type="button" class="btn-amber" id="stickyViewCart">View Cart (<span id="stickyCount">0</span>)</button>
-</div>
-
-<div class="overlay" id="overlay"></div>
-<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
-  <div class="drawer-head">
-    <h2>Your Cart</h2>
-    <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close cart">×</button>
-  </div>
-  <div class="drawer-items" id="cartItems"></div>
-  <div class="drawer-foot">
-    <div class="total"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
-    <button type="button" class="btn-amber" id="checkoutBtn" style="width:100%">Checkout Securely</button>
-    <p style="font-size:12.5px;color:var(--gray);margin:12px 0 0;text-align:center">🔒 Secure checkout · Price match guarantee</p>
-  </div>
-</aside>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const DEALS = [
-  { id: "macbook-air-m3", name: "MacBook Air M3 13\"", cat: "Laptops", icon: "💻", was: 119900, now: 89900, rating: 4.9, reviews: 1842, left: 8, total: 16, endsHrs: 6.4 },
-  { id: "airpods-pro-2", name: "AirPods Pro 2 with MagSafe Case", cat: "Audio", icon: "🎧", was: 24900, now: 16900, rating: 4.8, reviews: 3210, left: 23, total: 35, endsHrs: 5.2 },
-  { id: "samsung-tv", name: "Samsung 65\" OLED 4K Smart TV", cat: "Smart Home", icon: "📺", was: 219900, now: 139900, rating: 4.7, reviews: 967, left: 3, total: 25, endsHrs: 3.8 },
-  { id: "switch-oled", name: "Nintendo Switch OLED — White", cat: "Gaming", icon: "🎮", was: 34900, now: 27900, rating: 4.9, reviews: 5214, left: 18, total: 30, endsHrs: 7.5 },
-  { id: "gopro-hero-12", name: "GoPro HERO 12 Black", cat: "Cameras", icon: "📷", was: 39900, now: 24900, rating: 4.6, reviews: 1430, left: 6, total: 30, endsHrs: 4.6 },
-  { id: "kindle-paperwhite", name: "Kindle Paperwhite (16 GB)", cat: "Accessories", icon: "📖", was: 14900, now: 9400, rating: 4.8, reviews: 6802, left: 31, total: 45, endsHrs: 9.2 },
-  { id: "bose-flex", name: "Bose SoundLink Flex Bluetooth Speaker", cat: "Audio", icon: "🔊", was: 14900, now: 8900, rating: 4.7, reviews: 2218, left: 4, total: 40, endsHrs: 2.9 },
-  { id: "ipad-10", name: "iPad 10th Gen 64GB Wi-Fi", cat: "Laptops", icon: "📱", was: 44900, now: 32900, rating: 4.8, reviews: 1954, left: 15, total: 20, endsHrs: 6.9 },
-  { id: "mx-master-3s", name: "Logitech MX Master 3S Wireless Mouse", cat: "Accessories", icon: "🖱️", was: 9900, now: 6400, rating: 4.9, reviews: 4107, left: 22, total: 28, endsHrs: 8.3 },
-  { id: "sony-xm5", name: "Sony WH-1000XM5 Wireless Headphones", cat: "Audio", icon: "🎧", was: 34999, now: 18999, rating: 4.8, reviews: 2341, left: 12, total: 55, endsHrs: 4.4, featured: true }
-];
-const CATEGORIES = ["All Deals", "Laptops", "Audio", "Smartphones", "Cameras", "Gaming", "Accessories", "Smart Home"];
-const CART_KEY = "voltedge_cart_v1";
-const loadTime = Date.now();
-let activeCat = "All Deals";
-let searchQ = "";
-let cart = {};
-let wishlist = new Set();
-try { cart = JSON.parse(localStorage.getItem(CART_KEY) || "{}"); } catch { cart = {}; }
+const WA_NUMBER = "919779718814";
+const CART_KEY = "camdev_cart_v1";
+let products = [];
+let activeCat = "all";
 
-const $ = (s) => document.querySelector(s);
-const money = (c) => "$" + (c / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const dealById = (id) => DEALS.find((d) => d.id === id);
-const discountPct = (d) => Math.round((1 - d.now / d.was) * 100);
-const remainingPct = (d) => Math.round((d.left / d.total) * 100);
-const stockClass = (d) => { const p = remainingPct(d); return p > 50 ? "green" : p >= 20 ? "yellow" : "red"; };
-const stockLabel = (d) => {
-  const p = remainingPct(d);
-  if (p < 20 || d.left <= 4) return "Almost gone!";
-  if (d.left <= 10) return `Only ${d.left} left`;
-  return `${d.left} left`;
-};
-const endsAt = (d) => loadTime + d.endsHrs * 3600e3;
-function endsText(d) {
-  if (!d) return "";
-  const ms = Math.max(0, endsAt(d) - Date.now());
-  const h = Math.floor(ms / 3600e3);
-  const m = Math.floor((ms % 3600e3) / 60e3);
-  return `Ends in ${h}h ${String(m).padStart(2, "0")}m`;
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const money = (paise) => new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 2 }).format(paise / 100);
+
+function loadCart() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+    return Array.isArray(raw) ? raw.filter((x) => x && typeof x.id === "string").map((x) => ({ id: x.id, quantity: Math.max(1, Number(x.quantity) || 1) })) : [];
+  } catch { return []; }
 }
-function starsHtml(r) {
-  const full = Math.round(r);
-  return "★".repeat(full) + "☆".repeat(5 - full);
+function saveCart(cart) {
+  try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch {}
+  updateBagCount();
+}
+function updateBagCount() {
+  const count = loadCart().reduce((s, x) => s + x.quantity, 0);
+  document.getElementById("bagCount").textContent = count;
 }
 function toast(msg) {
-  const t = $("#toast");
+  const t = document.getElementById("toast");
   t.textContent = msg;
   t.classList.add("show");
-  clearTimeout(t._timer);
-  t._timer = setTimeout(() => t.classList.remove("show"), 2600);
-}
-
-/* Countdown to midnight */
-function midnightTonight() {
-  const d = new Date();
-  d.setHours(23, 59, 59, 999);
-  return d.getTime();
-}
-const saleEnd = midnightTonight();
-const prevVals = {};
-function setCount(id, val) {
-  const el = $(id);
-  const text = String(val).padStart(2, "0");
-  if (prevVals[id] !== text) {
-    el.textContent = text;
-    el.classList.remove("flip");
-    void el.offsetWidth;
-    el.classList.add("flip");
-    prevVals[id] = text;
-  }
-}
-function tickCountdowns() {
-  const ms = Math.max(0, saleEnd - Date.now());
-  const h = Math.floor(ms / 3600e3);
-  const m = Math.floor((ms % 3600e3) / 60e3);
-  const s = Math.floor((ms % 60e3) / 1000);
-  setCount("#cdH", h); setCount("#cdM", m); setCount("#cdS", s);
-  const fc = $("#featuredCountdown");
-  if (fc) fc.textContent = `${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
-  document.querySelectorAll("[data-ends-at]").forEach((el) => {
-    const left = Math.max(0, Number(el.dataset.endsAt) - Date.now());
-    if (el.hasAttribute("data-lightning")) {
-      const lm = Math.floor(left / 60e3), ls = Math.floor((left % 60e3) / 1000);
-      el.textContent = `Ends in ${String(lm).padStart(2,"0")}:${String(ls).padStart(2,"0")}`;
-    } else {
-      el.textContent = endsText(dealById(el.dataset.endsAtDeal));
-    }
-  });
-}
-
-/* Category tabs */
-function renderCats() {
-  const gridDeals = DEALS.filter((d) => !d.featured);
-  $("#catTabs").innerHTML = CATEGORIES.map((c) => {
-    const n = c === "All Deals" ? gridDeals.length : gridDeals.filter((d) => d.cat === c).length;
-    return `<button type="button" role="tab" aria-selected="${c === activeCat}" class="cat-tab ${c === activeCat ? "active" : ""}" data-cat="${c}">${c} <span class="cnt">(${n})</span></button>`;
-  }).join("");
-}
-$("#catTabs").addEventListener("click", (e) => {
-  const tab = e.target.closest("[data-cat]");
-  if (!tab) return;
-  activeCat = tab.dataset.cat;
-  renderCats();
-  renderGrid();
-});
-
-/* Deals grid */
-function dealCardHtml(d, idx) {
-  const pct = remainingPct(d);
-  return `
-  <article class="deal-card">
-    <div class="deal-media" role="img" aria-label="${escAttr(d.name)}">
-      <span aria-hidden="true">${d.icon}</span>
-      <span class="disc-badge">-${discountPct(d)}%</span>
-      <button type="button" class="wish-btn ${wishlist.has(d.id) ? "on" : ""}" data-wish="${d.id}" aria-label="Add ${escAttr(d.name)} to wishlist" aria-pressed="${wishlist.has(d.id)}">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-      </button>
-    </div>
-    <div class="deal-body">
-      <span class="deal-cat">${escAttr(d.cat)}</span>
-      <h3 class="deal-name">${escAttr(d.name)}</h3>
-      <div class="stars" aria-label="Rated ${d.rating} out of 5">${starsHtml(d.rating)} <span class="rev">${d.rating} (${d.reviews.toLocaleString()})</span></div>
-      <div class="deal-price"><span class="was">${money(d.was)}</span><span class="now">${money(d.now)}</span></div>
-      <div class="deal-ends" data-ends-at="${endsAt(d)}" data-ends-at-deal="${d.id}">${endsText(d)}</div>
-      <div class="stock-line">
-        <div class="stock-bar"><div class="stock-fill ${stockClass(d)}" style="width:${pct}%"></div></div>
-        <div class="stock-label ${pct < 20 ? "red" : "normal"}">${stockLabel(d)}</div>
-      </div>
-      <div class="spacer-sm"></div>
-      <button type="button" class="btn-amber" data-add-cart="${d.id}">Add to Cart</button>
-    </div>
-  </article>
-  ${idx === 3 ? `<div class="urgency-banner" role="status"><span class="fire" aria-hidden="true">🔥</span><span><span class="u-big"><span id="soldCount">42</span> items sold in the last hour</span><br><span class="u-small">Prices and availability change quickly. Don't wait!</span></span></div>` : ""}`;
-}
-function escAttr(s) {
-  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-}
-function renderGrid() {
-  const list = DEALS.filter((d) => !d.featured)
-    .filter((d) => activeCat === "All Deals" || d.cat === activeCat)
-    .filter((d) => !searchQ || (d.name + " " + d.cat).toLowerCase().includes(searchQ));
-  $("#dealsGrid").innerHTML = list.map(dealCardHtml).join("");
-  $("#noDeals").classList.toggle("hidden", list.length > 0);
-  $("#dealsSub").textContent = activeCat === "All Deals"
-    ? "Limited quantities — prices go back up when the timer hits zero."
-    : `${list.length} deal${list.length === 1 ? "" : "s"} in ${activeCat} — grab them before the timer hits zero.`;
-}
-$("#searchInput").addEventListener("input", (e) => {
-  searchQ = e.target.value.trim().toLowerCase();
-  renderGrid();
-  if (searchQ) document.getElementById("deals")?.scrollIntoView({ behavior: "smooth", block: "start" });
-});
-
-/* Lightning carousel */
-function renderLightning() {
-  const picks = DEALS.filter((d) => !d.featured).slice(0, 6);
-  $("#lightningTrack").innerHTML = picks.map((d, i) => {
-    const extraNow = Math.round(d.now * 0.9);
-    const ends = loadTime + (95 + i * 9) * 60e3;
-    return `<article class="lightning-card">
-      <div class="lm-media" role="img" aria-label="${escAttr(d.name)}"><span aria-hidden="true">${d.icon}</span><span class="extra-badge">EXTRA 10% OFF</span></div>
-      <div class="lightning-body">
-        <span class="nm">${escAttr(d.name)}</span>
-        <span class="deal-price" style="margin-top:2px"><span class="was">${money(d.was)}</span><span class="now" style="font-size:18px">${money(extraNow)}</span></span>
-        <span class="ends" data-lightning data-ends-at="${ends}">Ends in 00:00</span>
-        <button type="button" class="btn-amber" data-add-cart="${d.id}">Add to Cart</button>
-      </div>
-    </article>`;
-  }).join("");
-}
-/* Grab-to-scroll */
-(function initGrabScroll() {
-  const track = $("#lightningTrack");
-  let down = false, startX = 0, startScroll = 0, moved = false;
-  track.addEventListener("pointerdown", (e) => { down = true; moved = false; startX = e.clientX; startScroll = track.scrollLeft; track.classList.add("dragging"); });
-  window.addEventListener("pointermove", (e) => {
-    if (!down) return;
-    const dx = e.clientX - startX;
-    if (Math.abs(dx) > 4) moved = true;
-    track.scrollLeft = startScroll - dx;
-  });
-  window.addEventListener("pointerup", () => { down = false; track.classList.remove("dragging"); });
-  track.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
-})();
-
-/* Recently viewed */
-function renderRecent() {
-  const picks = ["airpods-pro-2", "gopro-hero-12", "ipad-10", "mx-master-3s"].map(dealById).filter(Boolean);
-  $("#recentGrid").innerHTML = picks.map((d) => `
-    <article class="deal-card">
-      <div class="deal-media" style="aspect-ratio:4/3;font-size:64px" role="img" aria-label="${escAttr(d.name)}">
-        <span aria-hidden="true">${d.icon}</span>
-        <span class="disc-badge">-${discountPct(d)}%</span>
-      </div>
-      <div class="deal-body">
-        <span class="deal-cat">${escAttr(d.cat)}</span>
-        <h3 class="deal-name" style="min-height:0">${escAttr(d.name)}</h3>
-        <div class="deal-price"><span class="was">${money(d.was)}</span><span class="now">${money(d.now)}</span></div>
-        <div class="recent-note">You viewed this 2 hours ago — now ${discountPct(d)}% off!</div>
-        <div class="spacer-sm"></div>
-        <button type="button" class="btn-amber" data-add-cart="${d.id}">Add to Cart</button>
-      </div>
-    </article>`).join("");
-}
-
-/* Cart */
-function saveCart() { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch {} }
-function cartCount() { return Object.values(cart).reduce((s, n) => s + n, 0); }
-function cartSubtotal() { return Object.entries(cart).reduce((s, [id, qty]) => s + (dealById(id)?.now || 0) * qty, 0); }
-function renderCart() {
-  const n = cartCount();
-  const badge = $("#cartCount");
-  badge.textContent = n;
-  badge.classList.toggle("zero", n === 0);
-  $("#stickyCount").textContent = n;
-  $("#stickyTotal").textContent = `Cart · ${money(cartSubtotal())}`;
-  $("#stickyBar").classList.toggle("show", n > 0);
-  const items = Object.entries(cart).filter(([id]) => dealById(id));
-  $("#cartItems").innerHTML = items.length ? items.map(([id, qty]) => {
-    const d = dealById(id);
-    return `<div class="cart-row">
-      <span class="thumb" aria-hidden="true">${d.icon}</span>
-      <div style="flex:1;min-width:0">
-        <h4>${escAttr(d.name)}</h4><small>${money(d.now)} each</small>
-        <div class="qty">
-          <button type="button" data-cart-qty="${id}:-1" aria-label="Decrease quantity">−</button>
-          <span>${qty}</span>
-          <button type="button" data-cart-qty="${id}:1" aria-label="Increase quantity">+</button>
-        </div>
-      </div>
-      <strong>${money(d.now * qty)}</strong>
-    </div>`;
-  }).join("") : `<div class="cart-empty">Your cart is empty.<br><br>Flash deals are selling fast — grab yours before midnight.</div>`;
-  $("#cartSubtotal").textContent = money(cartSubtotal());
+  setTimeout(() => t.classList.remove("show"), 2600);
 }
 function addToCart(id) {
-  const d = dealById(id);
-  if (!d) return;
-  cart[id] = (cart[id] || 0) + 1;
-  saveCart();
-  renderCart();
-  toast(`Added ${d.name} to cart`);
+  const p = products.find((x) => x.id === id);
+  if (!p) return;
+  const cart = loadCart();
+  const row = cart.find((x) => x.id === id);
+  if (row) row.quantity++;
+  else cart.push({ id, quantity: 1 });
+  saveCart(cart);
+  toast(`Added ${p.name} to your bag`);
 }
-document.addEventListener("click", (e) => {
-  const add = e.target.closest("[data-add-cart]");
-  if (add) { addToCart(add.dataset.addCart); return; }
-  const wish = e.target.closest("[data-wish]");
-  if (wish) {
-    const id = wish.dataset.wish;
-    if (wishlist.has(id)) { wishlist.delete(id); toast("Removed from wishlist"); }
-    else { wishlist.add(id); toast("Saved to wishlist"); }
-    wish.classList.toggle("on", wishlist.has(id));
-    wish.setAttribute("aria-pressed", String(wishlist.has(id)));
-    return;
+
+function renderTabs() {
+  const cats = ["all", ...new Set(products.map((p) => p.category))];
+  document.getElementById("catTabs").innerHTML = cats.map((c) => `
+    <button type="button" class="cat-tab ${activeCat === c ? "active" : ""}" data-cat="${esc(c)}">${c === "all" ? "All Offers" : esc(c)}</button>
+  `).join("");
+}
+
+function renderDeals() {
+  const list = products.filter((p) => activeCat === "all" || p.category === activeCat);
+  const badges = {
+    "camdev-pro": "20 Capsules · Flagship",
+    "kiran-plus": "Immunity Offer",
+    "alfa-plus": "30 Capsules · 6 Herbs"
+  };
+  document.getElementById("dealsGrid").innerHTML = list.map((p) => `
+    <article class="deal-card">
+      <div class="deal-img">
+        <img src="${esc(p.image)}" alt="${esc(p.name)}">
+        <span class="deal-badge">${esc(badges[p.id] || p.category)}</span>
+      </div>
+      <div class="deal-body">
+        <div class="deal-cat">${esc(p.category)}${p.tagline ? ` · ${esc(p.tagline)}` : ""}</div>
+        <h3>${esc(p.name)}</h3>
+        <p>${esc(p.description)}</p>
+        <div class="deal-meta">
+          <div class="deal-price-row">
+            <span class="deal-price">${p.priceConfigured ? money(p.pricePaise) : "Price on request"}</span>
+            <span>${esc(p.packSize || "Wellness Pack")}</span>
+          </div>
+          <div class="deal-actions">
+            <button type="button" class="btn" data-add="${esc(p.id)}">Add to Bag</button>
+            <a class="btn btn-outline" href="/product/${encodeURIComponent(p.id)}">Details →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  `).join("");
+}
+
+document.getElementById("catTabs").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-cat]");
+  if (!btn) return;
+  activeCat = btn.dataset.cat;
+  renderTabs();
+  renderDeals();
+});
+
+document.getElementById("dealsGrid").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-add]");
+  if (btn) addToCart(btn.dataset.add);
+});
+
+document.getElementById("addAllComboBtn").addEventListener("click", () => {
+  const cart = loadCart();
+  products.forEach((p) => {
+    const row = cart.find((x) => x.id === p.id);
+    if (row) row.quantity++;
+    else cart.push({ id: p.id, quantity: 1 });
+  });
+  saveCart(cart);
+  toast("Added all 3 formulations to your bag");
+});
+
+function tickClock() {
+  const now = new Date();
+  const end = new Date(now);
+  end.setHours(23, 59, 59, 999);
+  const ms = Math.max(0, end - now);
+  const pad = (n) => String(n).padStart(2, "0");
+  document.getElementById("cdH").textContent = pad(Math.floor(ms / 36e5));
+  document.getElementById("cdM").textContent = pad(Math.floor(ms / 6e4) % 60);
+  document.getElementById("cdS").textContent = pad(Math.floor(ms / 1e3) % 60);
+}
+
+async function init() {
+  document.getElementById("year").textContent = new Date().getFullYear();
+  updateBagCount();
+  tickClock();
+  setInterval(tickClock, 1000);
+  try {
+    const res = await fetch("/api/products");
+    if (res.ok) {
+      products = await res.json();
+      renderTabs();
+      renderDeals();
+    }
+  } catch {
+    toast("Unable to load offers. Please refresh.");
   }
-  const qtyBtn = e.target.closest("[data-cart-qty]");
-  if (qtyBtn) {
-    const [id, delta] = qtyBtn.dataset.cartQty.split(":");
-    cart[id] = (cart[id] || 0) + Number(delta);
-    if (cart[id] < 1) delete cart[id];
-    saveCart(); renderCart();
-  }
-});
-function openCart() { $("#cartDrawer").classList.add("open"); $("#overlay").classList.add("show"); }
-function closeCart() { $("#cartDrawer").classList.remove("open"); $("#overlay").classList.remove("show"); }
-$("#openCartBtn").addEventListener("click", openCart);
-$("#stickyViewCart").addEventListener("click", openCart);
-$("#closeCartBtn").addEventListener("click", closeCart);
-$("#overlay").addEventListener("click", closeCart);
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCart(); });
-$("#checkoutBtn").addEventListener("click", () => {
-  if (!cartCount()) return toast("Your cart is empty");
-  toast(`${cartCount()} item(s) · ${money(cartSubtotal())} — Demo checkout, no payment taken`);
-});
+}
 
-/* Email alerts */
-$("#alertForm").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const email = $("#alertEmail").value.trim();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return toast("Please enter a valid email address");
-  $("#alertForm").classList.add("hidden");
-  $("#alertOk").classList.remove("hidden");
-  toast("You're on the list for flash sale alerts");
-});
-
-/* Sold counter ticker */
-setInterval(() => {
-  const el = $("#soldCount");
-  if (!el) return;
-  const cur = parseInt(el.textContent || "42", 10);
-  el.textContent = String(cur + (Math.random() > .5 ? 1 : 0));
-}, 18000);
-
-/* Init */
-$("#year").textContent = new Date().getFullYear();
-renderCats();
-renderGrid();
-renderLightning();
-renderRecent();
-renderCart();
-tickCountdowns();
-setInterval(tickCountdowns, 1000);
+init();
 </script>
 </body>
 </html>
