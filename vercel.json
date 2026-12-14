@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/index.js" },
+    { "source": "/", "destination": "/public/index.html" },
+    { "source": "/images/:path*", "destination": "/public/images/:path*" },
+    { "source": "/account", "destination": "/account/index.html" },
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/checkout", "destination": "/checkout/index.html" },
+    { "source": "/track", "destination": "/tracking/index.html" },
+    { "source": "/wishlist", "destination": "/wishlist/index.html" },
+    { "source": "/search", "destination": "/search/index.html" },
+    { "source": "/deals", "destination": "/deals/index.html" },
+    { "source": "/product/:id", "destination": "/product/index.html" }
+  ]
+}

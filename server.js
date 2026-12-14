@@ -4,7 +4,8 @@ const express = require("express");
 const helmet = require("helmet");
 const rateLimit = require("express-rate-limit");
 const Razorpay = require("razorpay");
-const Database = require("better-sqlite3");
+let Database = null;
+try { Database = require("better-sqlite3"); } catch (e) { console.error("better-sqlite3 unavailable:", e.message); }
 const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
@@ -12,7 +13,22 @@ const path = require("path");
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const ROOT = __dirname;
-const db = new Database(path.join(ROOT, "camdev-orders.sqlite"));
+function openDatabase() {
+  if (!Database) return null;
+  try {
+    return new Database(process.env.VERCEL ? "/tmp/camdev-orders.sqlite" : path.join(ROOT, "camdev-orders.sqlite"));
+  } catch (e) {
+    console.error("File database unavailable, using in-memory database:", e.message);
+    try { return new Database(":memory:"); } catch { return null; }
+  }
+}
+const realDb = openDatabase();
+const dbAvailable = Boolean(realDb);
+const db = realDb || {
+  pragma() {},
+  exec() {},
+  prepare() { return { get: () => undefined, all: () => [], run: () => ({ changes: 0 }) }; }
+};
 
 db.pragma("journal_mode = WAL");
 db.exec(`
@@ -107,6 +123,22 @@ if (!orderColumns.includes("customer_id")) {
 const wishlistColumns = db.prepare("PRAGMA table_info(customer_wishlist)").all().map((c) => c.name);
 if (!wishlistColumns.includes("list_id")) {
   db.exec("ALTER TABLE customer_wishlist ADD COLUMN list_id TEXT");
+}
+
+if (!dbAvailable) {
+  app.use((req, res, next) => {
+    if (
+      req.path.startsWith("/api/admin/orders") ||
+      req.path.startsWith("/api/account") ||
+      req.path === "/api/track" ||
+      req.path === "/api/create-order" ||
+      req.path === "/api/verify-payment" ||
+      req.path === "/api/razorpay-webhook"
+    ) {
+      return res.status(503).json({ error: "Database is unavailable on this deployment." });
+    }
+    next();
+  });
 }
 
 const products = JSON.parse(fs.readFileSync(path.join(ROOT, "products.json"), "utf8"));
@@ -1502,7 +1534,11 @@ app.post("/api/verify-payment", (req, res) => {
 
 app.get("/api/health", (req, res) => res.json({ ok: true }));
 
-app.listen(PORT, () => {
-  console.log(`Camdev Pro running at http://localhost:${PORT}`);
-  console.log(`Admin console: http://localhost:${PORT}/admin (password: ADMIN_PASSWORD in .env)`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Camdev Pro running at http://localhost:${PORT}`);
+    console.log(`Admin console: http://localhost:${PORT}/admin (password: ADMIN_PASSWORD in .env)`);
+  });
+}
+
+module.exports = app;
