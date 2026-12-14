@@ -4,4 +4,6 @@
 // Express deployment as well as on Vercel.
 import { injectSpeedInsights } from "/vendor/speed-insights.js";
 
-injectSpeedInsights();
+if (!["localhost", "127.0.0.1", ""].includes(location.hostname)) {
+  injectSpeedInsights();
+}
