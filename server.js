@@ -141,7 +141,12 @@ if (!dbAvailable) {
   });
 }
 
-const products = JSON.parse(fs.readFileSync(path.join(ROOT, "products.json"), "utf8"));
+let products;
+try {
+  products = JSON.parse(fs.readFileSync(path.join(ROOT, "products.json"), "utf8"));
+} catch {
+  products = require("./products.json");
+}
 const whatsappNumber = process.env.WHATSAPP_NUMBER || "919779718814";
 
 const razorpayConfigured =
