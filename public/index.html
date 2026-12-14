@@ -502,9 +502,19 @@ button { cursor: pointer; }
   outline: 2px solid hsl(var(--accent-pink));
   outline-offset: 3px;
 }
-.route-card > img {
+.route-media {
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  background: #ffffff;
+  padding: 10px;
+  border-bottom: 1px solid hsl(var(--border));
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.route-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   display: block;
 }
 .route-body {
@@ -965,10 +975,11 @@ button { cursor: pointer; }
   position: relative;
   display: block;
   width: 100%;
-  padding: 0;
+  aspect-ratio: 4 / 3;
+  padding: 8px;
   border-radius: 16px;
   overflow: hidden;
-  background: transparent;
+  background: #ffffff;
   margin-bottom: 18px;
   border: 1px solid hsl(var(--border));
   cursor: pointer;
@@ -976,7 +987,8 @@ button { cursor: pointer; }
 }
 .card-photo img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
   display: block;
   transition: transform 0.35s ease;
 }
@@ -2250,9 +2262,10 @@ body.announce-hidden .hero { padding-top: 72px; }
 
 .cat-section { background: hsl(var(--background)); padding: 96px 60px 0; }
 .cat-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
-.cat-tile { position: relative; display: block; aspect-ratio: 4/3; border-radius: 20px; overflow: hidden; background: hsl(var(--dark-green)); text-decoration: none; }
-.cat-tile::before { content: ""; position: absolute; inset: 0; background-image: var(--tile-bg); background-size: cover; background-position: center; filter: blur(18px); transform: scale(1.18); }
-.cat-tile img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .5s ease; }
+.cat-tile { position: relative; display: block; aspect-ratio: 5/4; border-radius: 20px; overflow: hidden; background: hsl(var(--dark-green)); text-decoration: none; }
+.cat-tile img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: center 5%; display: block; transition: transform .5s ease; }
+.cat-tile:nth-child(4) img, .cat-tile:nth-child(5) img { object-position: center; }
+.cat-tile:nth-child(6) img { object-position: 49% center; }
 .cat-tile:hover img { transform: scale(1.06); }
 .cat-tile .cat-label { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 46px 20px 18px; background: linear-gradient(transparent, rgba(10,26,20,.85)); color: hsl(var(--ivory)); }
 .cat-tile .cat-name { display: block; font-family: 'Anton', sans-serif; font-size: 21px; text-transform: uppercase; letter-spacing: .02em; }
@@ -2287,7 +2300,10 @@ body.announce-hidden .hero { padding-top: 72px; }
 @media (max-width: 1024px) { .new-track { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .new-track { grid-template-columns: 1fr; } }
 .new-card { min-width: 0; background: #fff; border: 1px solid hsl(var(--border)); border-radius: 18px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
-.new-card img { width: 100%; height: auto; display: block; }
+.new-media { width: 100%; aspect-ratio: 5/4; overflow: hidden; background: hsl(var(--dark-green)); flex-shrink: 0; }
+.new-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 5%; display: block; transition: transform .4s ease; }
+.new-card:hover .new-media img { transform: scale(1.04); }
+.new-card:last-child .new-media img { object-position: center; }
 .new-badge { position: absolute; top: 12px; left: 12px; background: hsl(var(--accent-pink)); color: hsl(340 45% 32%); border-radius: 999px; padding: 4px 12px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .new-body { padding: 18px; display: flex; flex-direction: column; gap: 5px; flex: 1; }
 .new-body h3 { font-size: 19px; }
@@ -2319,6 +2335,7 @@ body.announce-hidden .hero { padding-top: 72px; }
   .promo-box { width: 52px; height: 52px; font-size: 21px; }
 }
 </style>
+<script type="module" src="/speed-insights-init.js"></script>
 </head>
 <body>
 
@@ -2466,27 +2483,27 @@ body.announce-hidden .hero { padding-top: 72px; }
     <h2 id="catTitle">Browse by need</h2>
   </div>
   <div class="cat-grid">
-    <a class="cat-tile" href="#products" data-mega-filter="Sexual Wellness" style="--tile-bg:url('/images/camdev-pro/sunrise-benefits.jpg')">
+    <a class="cat-tile" href="#products" data-mega-filter="Sexual Wellness">
       <img src="/images/camdev-pro/sunrise-benefits.jpg" alt="CAMDEV PRO — a complete solution for strength, stamina and vitality" width="1000" height="667" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Sexual Wellness</span><span class="cat-sub">CAMDEV PRO · 20 Capsules</span></span>
     </a>
-    <a class="cat-tile" href="#products" data-mega-filter="Immunity" style="--tile-bg:url('/images/kiran-plus/stronger-immunity-lifestyle.jpg')">
+    <a class="cat-tile" href="#products" data-mega-filter="Immunity">
       <img src="/images/kiran-plus/stronger-immunity-lifestyle.jpg" alt="Woman holding a KIRAN PLUS sachet — stronger immunity, healthier you" width="1000" height="667" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Immunity</span><span class="cat-sub">KIRAN PLUS · General Wellness</span></span>
     </a>
-    <a class="cat-tile" href="#products" data-mega-filter="Stamina &amp; Immunity" style="--tile-bg:url('/images/alfa-plus/lifestyle.jpg')">
+    <a class="cat-tile" href="#products" data-mega-filter="Stamina &amp; Immunity">
       <img src="/images/alfa-plus/lifestyle.jpg" alt="Man holding ALFA PLUS capsules — natural care for a healthier life" width="1000" height="667" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Stamina &amp; Immunity</span><span class="cat-sub">ALFA PLUS · 30 Capsules</span></span>
     </a>
-    <a class="cat-tile" href="#about" style="--tile-bg:url('/images/about/ashwagandha-cinematic.jpg')">
+    <a class="cat-tile" href="#about">
       <img src="/images/about/ashwagandha-cinematic.jpg" alt="Ashwagandha roots with fresh green leaves on a stone surface" width="1200" height="670" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Botanicals</span><span class="cat-sub">Six key botanicals in ALFA PLUS</span></span>
     </a>
-    <a class="cat-tile" href="#products" data-mega-filter="all" style="--tile-bg:url('/images/camdev-pro/product-bottle.jpg')">
+    <a class="cat-tile" href="#products" data-mega-filter="all">
       <img src="/images/camdev-pro/product-bottle.jpg" alt="CAMDEV PRO capsule box and bottle with a golden capsule" width="419" height="375" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Capsule Packs</span><span class="cat-sub">20 &amp; 30 capsule packs</span></span>
     </a>
-    <a class="cat-tile" href="/deals" style="--tile-bg:url('/images/alfa-plus-hd.jpg')">
+    <a class="cat-tile" href="/deals">
       <img src="/images/alfa-plus-hd.jpg" alt="ALFA PLUS — 30 capsules" width="814" height="410" loading="lazy" decoding="async">
       <span class="cat-label"><span class="cat-name">Flash Deals</span><span class="cat-sub">Limited-time offers, ends tonight</span></span>
     </a>
@@ -2502,7 +2519,7 @@ body.announce-hidden .hero { padding-top: 72px; }
   </div>
   <div class="routes-grid">
     <a class="route-card" href="#products">
-      <img src="/images/camdev-pro/product-bottle.jpg" alt="CAMDEV PRO capsule box and bottle with a golden capsule" width="419" height="375" loading="lazy" decoding="async">
+      <div class="route-media"><img src="/images/camdev-pro/product-bottle.jpg" alt="CAMDEV PRO capsule box and bottle with a golden capsule" width="419" height="375" loading="lazy" decoding="async"></div>
       <div class="route-body">
         <span class="route-pack">20 Capsules</span>
         <h3>CAMDEV PRO</h3>
@@ -2511,7 +2528,7 @@ body.announce-hidden .hero { padding-top: 72px; }
       </div>
     </a>
     <a class="route-card" href="#products">
-      <img src="/images/kiran-plus/product-box-sachet.jpg" alt="KIRAN PLUS health and immunity enhancer box with a sachet" width="600" height="531" loading="lazy" decoding="async">
+      <div class="route-media"><img src="/images/kiran-plus/product-box-sachet.jpg" alt="KIRAN PLUS health and immunity enhancer box with a sachet" width="600" height="531" loading="lazy" decoding="async"></div>
       <div class="route-body">
         <span class="route-pack">General Wellness</span>
         <h3>KIRAN PLUS</h3>
@@ -2520,7 +2537,7 @@ body.announce-hidden .hero { padding-top: 72px; }
       </div>
     </a>
     <a class="route-card" href="#products">
-      <img src="/images/alfa-plus/product.jpg" alt="ALFA PLUS capsules box and bottle with golden capsules" width="1000" height="667" loading="lazy" decoding="async">
+      <div class="route-media"><img src="/images/alfa-plus/product.jpg" alt="ALFA PLUS capsules box and bottle with golden capsules" width="1000" height="667" loading="lazy" decoding="async"></div>
       <div class="route-body">
         <span class="route-pack">30 Capsules</span>
         <h3>ALFA PLUS</h3>
@@ -2587,7 +2604,7 @@ body.announce-hidden .hero { padding-top: 72px; }
   </div>
   <div class="new-track" id="newTrack">
     <article class="new-card">
-      <img src="/images/camdev-pro/sunrise-benefits.jpg" alt="CAMDEV PRO — a complete solution for strength, stamina and vitality" width="1000" height="667" loading="lazy" decoding="async">
+      <div class="new-media"><img src="/images/camdev-pro/sunrise-benefits.jpg" alt="CAMDEV PRO — a complete solution for strength, stamina and vitality" width="1000" height="667" loading="lazy" decoding="async"></div>
       <span class="new-badge">New</span>
       <div class="new-body">
         <h3>CAMDEV PRO</h3>
@@ -2596,7 +2613,7 @@ body.announce-hidden .hero { padding-top: 72px; }
       </div>
     </article>
     <article class="new-card">
-      <img src="/images/kiran-plus/stronger-immunity-lifestyle.jpg" alt="Woman holding a KIRAN PLUS sachet — stronger immunity, healthier you" width="1000" height="667" loading="lazy" decoding="async">
+      <div class="new-media"><img src="/images/kiran-plus/stronger-immunity-lifestyle.jpg" alt="Woman holding a KIRAN PLUS sachet — stronger immunity, healthier you" width="1000" height="667" loading="lazy" decoding="async"></div>
       <span class="new-badge">New</span>
       <div class="new-body">
         <h3>KIRAN PLUS</h3>
@@ -2605,7 +2622,7 @@ body.announce-hidden .hero { padding-top: 72px; }
       </div>
     </article>
     <article class="new-card">
-      <img src="/images/alfa-plus/lifestyle.jpg" alt="Man holding ALFA PLUS capsules — natural care for a healthier life" width="1000" height="667" loading="lazy" decoding="async">
+      <div class="new-media"><img src="/images/alfa-plus/lifestyle.jpg" alt="Man holding ALFA PLUS capsules — natural care for a healthier life" width="1000" height="667" loading="lazy" decoding="async"></div>
       <span class="new-badge">New</span>
       <div class="new-body">
         <h3>ALFA PLUS</h3>
@@ -2614,7 +2631,7 @@ body.announce-hidden .hero { padding-top: 72px; }
       </div>
     </article>
     <article class="new-card">
-      <img src="/images/about/guduchi-cinematic.jpg" alt="Guduchi stems and heart-shaped leaves with dew drops" width="1200" height="670" loading="lazy" decoding="async">
+      <div class="new-media"><img src="/images/about/guduchi-cinematic.jpg" alt="Guduchi stems and heart-shaped leaves with dew drops" width="1200" height="670" loading="lazy" decoding="async"></div>
       <span class="new-badge">New</span>
       <div class="new-body">
         <h3>Botanicals</h3>
